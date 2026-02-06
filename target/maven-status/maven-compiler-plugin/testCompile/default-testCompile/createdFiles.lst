@@ -1,6 +1,8 @@
-com\pages\LoginPage.class
-com\pages\ProductPage.class
-com\StepDefnitions\loginPageSteps.class
+com\helper\Base.class
+com\helper\Hooks.class
 com\pages\PaymentPage.class
-com\StepDefnitions\PaymentPageSteps.class
 com\runner\TestRunner.class
+com\pages\LoginPage.class
+com\StepDefinitions\loginPageSteps.class
+com\pages\ProductPage.class
+com\StepDefinitions\PaymentPageSteps.class

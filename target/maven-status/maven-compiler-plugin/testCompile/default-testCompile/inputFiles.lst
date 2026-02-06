@@ -1,6 +1,8 @@
-D:\Prashant\com.TestAutomation\src\test\java\com\pages\LoginPage.java
-D:\Prashant\com.TestAutomation\src\test\java\com\pages\PaymentPage.java
-D:\Prashant\com.TestAutomation\src\test\java\com\pages\ProductPage.java
-D:\Prashant\com.TestAutomation\src\test\java\com\runner\TestRunner.java
-D:\Prashant\com.TestAutomation\src\test\java\com\StepDefnitions\loginPageSteps.java
-D:\Prashant\com.TestAutomation\src\test\java\com\StepDefnitions\PaymentPageSteps.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\helper\Base.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\helper\Hooks.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\pages\LoginPage.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\pages\PaymentPage.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\pages\ProductPage.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\runner\TestRunner.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\StepDefinitions\loginPageSteps.java
+D:\Prashant\Project 2.0\com.Testngworkspace\src\test\java\com\StepDefinitions\PaymentPageSteps.java

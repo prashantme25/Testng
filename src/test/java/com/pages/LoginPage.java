@@ -13,7 +13,7 @@ public class LoginPage extends Base {
 	public void enterUserAndPassword() {
 
 		waitForElement(username).sendKeys(prop.getProperty("username"));
-		waitForElement(password).sendKeys(prop.getProperty("passwwordText"));
+		waitForElement(password).sendKeys(prop.getProperty("passwordText"));
 
 	}
 
